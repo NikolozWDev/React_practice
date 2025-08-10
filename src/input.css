@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+@layer base {
+    .primary {
+        @apply pt-[80px]
+    }
+    .userinfo {
+        @apply text-black font-bold font-serif text-[18px]
+    }
+    .userpro {
+        @apply underline decoration-wavy decoration-green-500
+    }
+}
