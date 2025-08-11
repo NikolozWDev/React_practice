@@ -5,7 +5,7 @@ const KanbanBoard = () => {
 
 
     return (
-        <div>
+        <div className={`flex flex-row justify-center items-center`}>
             <KanbanMain />
         </div>
     )
